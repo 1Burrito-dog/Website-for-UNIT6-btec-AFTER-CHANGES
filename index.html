@@ -1,0 +1,198 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Website</title>
+
+<style>
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffce0;
+  color: #004225;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* High contrast mode */
+.high-contrast {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.high-contrast nav button {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+/* Navigation buttons */
+nav button {
+  padding: 8px 12px;
+  cursor: pointer;
+  background-color: #8af0bf;
+  color: #004225;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav button:hover {
+  background-color: #006633;
+  color: #ffffff;
+}
+
+/* About section */
+.about-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px;
+  flex: 1;
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+/* Image grid */
+.image-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+
+.image-group img {
+  width: 400px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width : 766px ){
+  .about-section {
+    flex-direction: column;
+  }
+
+  .image-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #004225;
+  color: #fffce0;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Accessibility controls */
+.accessibility-controls {
+  margin-top: 10px;
+}
+
+.accessibility-controls button {
+  margin: 5px;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Hot Beans Web development</h1>
+
+  <nav>
+    <a href="index.html"><button>Home</button></a> | 
+    <a href="jobspec.html"><button>Job Specification</button></a> | 
+    <a href="developers.html"><button>Current Web Developers</button></a> | 
+    <a href="course.html"><button>Web Development Courses</button></a> | 
+    <a href="apply.html"><button>Apply Now</button></a>
+  </nav>
+</header>
+
+<div class="about-section">
+  
+  <div class="about-text">
+    <h2>About the Company</h2>
+    <p>
+Welcome to Hot Beans, where creativity meets code! We’re a passionate web development company dedicated to crafting dynamic,
+user-friendly, and visually stunning websites that help businesses thrive online.
+    </p>
+    <p>
+At Hot Beans, we believe every brand has a story, and your website should tell it beautifully.
+From sleek landing pages to complex web applications,
+we combine the latest technologies with innovative design to deliver solutions that not only look great but perform flawlessly.
+    </p>
+
+    <h3>Why join us?</h3> 
+    <p>
+At Hot Beans, we turn ideas into dynamic, high-performing websites and applications that help businesses shine online.
+We’re passionate about creating digital experiences that are not only beautiful and functional but also tailored to our clients’ goals.
+    </p>	
+    <p>
+Join us, and be part of a team and community where your ideas matter, your skills grow, and your work makes an impact.
+    </p>		  
+  </div>
+
+  <div class="image-group">
+    <img src="office.jpg" alt="Office workspace">
+    <img src="office2.jpg" alt="Modern office interior">
+    <img src="building.jpg" alt="Company building exterior">
+    <img src="meeting.jpg" alt="Team meeting">
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Web Development Hiring Website. All rights reserved.</p>
+
+  <div class="accessibility-controls" aria-label="Accessibility controls">
+    <p><strong>Accessibility:</strong></p>
+    <button onclick="changeFontSize(1.1)" aria-label="Increase text size">A+</button>
+    <button onclick="changeFontSize(0.9)" aria-label="Decrease text size">A-</button>
+    <button onclick="toggleContrast()" aria-label="Toggle high contrast mode">High Contrast</button>
+  </div>
+</footer>
+
+<script>
+let currentSize = 1;
+
+function changeFontSize(factor) {
+  currentSize *= factor;
+  document.body.style.fontSize = currentSize + "em";
+}
+
+function toggleContrast() {
+  document.body.classList.toggle("high-contrast");
+}
+</script>
+
+</body>
+</html>

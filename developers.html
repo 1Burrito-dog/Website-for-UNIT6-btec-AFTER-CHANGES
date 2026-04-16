@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Website</title>
+
+<style>
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffce0;
+  color: #004225;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+nav button {
+  padding: 8px 12px;
+  cursor: pointer;
+  background-color: #8af0bf;
+  color: #004225;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav button:hover {
+  background-color: #006633;
+  color: #ffffff;
+}
+
+/* Main Section */
+.content-section {
+  padding: 40px;
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 60px;
+  align-items: center;
+}
+
+/* Text Box */
+.text-box {
+  flex: 1;
+  max-width: 300px;
+}
+
+/* Image Box */
+.image-box {
+  flex: 1;
+  text-align: center;
+}
+
+.image-box img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-box, .image-box {
+    max-width: 100%;
+  }
+
+  .image-box img {
+    max-width: 100%;
+  }
+}
+
+footer {
+  background-color: #004225;
+  color: #fffce0;
+  text-align: center;
+  padding: 10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Hot Beans Web Development</h1>
+
+  <nav>
+    <a href="index.html"><button>Home</button></a> | 
+    <a href="jobspec.html"><button>Job Specification</button></a> | 
+    <a href="developers.html"><button>Current Web Developers</button></a> | 
+    <a href="course.html"><button>Web Development Courses</button></a> | 
+    <a href="apply.html"><button>Apply Now</button></a>
+  </nav>
+</header>
+
+<div class="content-section">
+
+  <!-- Row 1 -->
+  <div class="row">
+
+    <div class="text-box">
+      <h2>Mike Oxlong</h2>
+      <p>
+        I’m passionate about working at the web development company because I love turning creative ideas into innovative digital solutions every day.
+      </p>
+    </div>
+
+    <div class="image-box">
+      <img src="worker4.jpg" alt="Office">
+    </div>
+
+    <div class="text-box">
+      <h2>Bertha Whales</h2>
+      <p>
+      I love working at the web development company because it allows me to be creative, solve problems, and help bring exciting digital projects to life every day.
+      </p>
+    </div>
+
+    <div class="image-box">
+      <img src="worker1.jpg" alt="Office 2">
+    </div>
+
+  </div>
+
+  <!-- Row 2 -->
+  <div class="row">
+
+    <div class="text-box">
+      <h2>Wyat Johnson</h2>
+      <p>
+I really enjoy working at the web development company because it challenges me to grow my skills and contribute to exciting, innovative projects every day.
+      </p>
+    </div>
+
+    <div class="image-box">
+      <img src="worker6.jpg" alt="Meeting">
+    </div>
+
+    <div class="text-box">
+      <h2>Daniel Carpenter</h2>
+      <p>
+I’m proud to work at the web development company because it gives me the opportunity to collaborate with a talented team and build high-quality digital solutions that make a real impact.
+      </p>
+    </div>
+
+    <div class="image-box">
+      <img src="worker5.jpg" alt="Building">
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Web Development Hiring Website. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
